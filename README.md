@@ -12,4 +12,4 @@ A Flask web app that sorts news text into World/Politics, Sports, Business or Sc
 Open http://127.0.0.1:5000
 
 ## Live demo
-Add your Render link here.
+https://news-classifier-v5op.onrender.com/
