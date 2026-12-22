@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: news-category-classifier
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python -m nltk.downloader -d nltk_data punkt_tab wordnet
+    startCommand: gunicorn app:app
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
